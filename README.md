@@ -140,5 +140,3 @@ d:\Sistem Informasi\
 ```
 
 ---
-
-Dibuat dengan bangga untuk pemenuhan **Tugas Tengah Semester (UTS) Ganjil 2026/2027** — **RYDO DANI ALBARU SALMAN (NIM 243107030019)**, Program Studi D3 Manajemen Informatika PSDKU Kota Kediri, Politeknik Negeri Malang.
